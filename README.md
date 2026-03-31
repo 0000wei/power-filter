@@ -35,12 +35,33 @@ Power Filter is a powerful WordPress plugin that provides everything you need to
 - ✅ Horizontal or vertical layouts
 - ✅ Mobile-friendly with popup/drawer modes
 
-### SEO Features
+### SEO Features (NEW!)
 - ✅ SEO-friendly filter URLs
 - ✅ Custom page titles for filter pages
 - ✅ Meta descriptions
 - ✅ XML sitemap for filter pages
 - ✅ Canonical URLs
+- ✅ **Schema.org structured data**
+- ✅ **Open Graph tags**
+- ✅ **Twitter Cards**
+- ✅ **Yoast SEO compatibility**
+- ✅ **Rank Math compatibility**
+- ✅ **Multilingual hreflang tags**
+
+### Advanced Caching (NEW!)
+- ✅ Object Cache support
+- ✅ Transient-based caching
+- ✅ Cache statistics
+- ✅ Cache warming
+- ✅ Automatic cache invalidation
+- ✅ Group-based cache management
+
+### Elementor Integration (NEW!)
+- ✅ Filters widget
+- ✅ Results grid widget
+- ✅ Sorting widget
+- ✅ Active chips widget
+- ✅ Full Elementor styling controls
 
 ### Developer Features
 - ✅ Shortcodes for easy integration
@@ -48,6 +69,7 @@ Power Filter is a powerful WordPress plugin that provides everything you need to
 - ✅ Hooks and filters for customization
 - ✅ Import/Export filter sets
 - ✅ Duplicate filter sets
+- ✅ **PHPUnit test suite**
 
 ## Installation
 
@@ -60,6 +82,11 @@ Power Filter is a powerful WordPress plugin that provides everything you need to
 ### Via FTP
 1. Upload the `power-filter` folder to `/wp-content/plugins/`
 2. Activate the plugin through the 'Plugins' menu in WordPress
+
+### Composer
+```bash
+composer require power-filter/power-filter
+```
 
 ## Usage
 
@@ -93,6 +120,11 @@ Power Filter is a powerful WordPress plugin that provides everything you need to
 1. Go to **Appearance > Widgets**
 2. Drag "Power Filter" widget to your sidebar
 3. Select the filter set and configure options
+
+#### Using Elementor
+1. Edit a page with Elementor
+2. Search for "Power Filter" widgets
+3. Drag and configure the widgets
 
 ### Supported Filter Types
 
@@ -154,19 +186,50 @@ add_filter('pf_query_args', function($args, $set_id) {
 }, 10, 2);
 ```
 
+## Running Tests
+
+```bash
+# Install dependencies
+composer install
+
+# Run PHPUnit tests
+composer test
+
+# Run code linting
+composer lint
+
+# Fix code style issues
+composer lint-fix
+```
+
 ## Frequently Asked Questions
 
 ### Can I filter custom post types?
 Yes! Power Filter supports any public post type, including custom post types.
 
 ### Does it work with page builders?
-Yes, you can use shortcodes with Elementor, Divi, WPBakery, and other page builders.
+Yes, you can use shortcodes with Elementor, Divi, WPBakery, and other page builders. Native Elementor widgets are also available.
 
 ### Is it compatible with WooCommerce?
 Yes, Power Filter has built-in WooCommerce support with special features for products.
 
 ### Can I customize the appearance?
 Yes, you can customize CSS or use template overrides in your theme.
+
+## Performance
+
+- **Caching**: Built-in object cache and transient support
+- **Optimized queries**: Batch SQL for filter counts
+- **Lazy loading**: AJAX pagination without full page reload
+- **CSS/JS minification**: Assets are optimized for production
+
+## Security
+
+- **SQL injection protection**: All queries use `$wpdb->prepare()`
+- **XSS protection**: Proper output escaping throughout
+- **CSRF protection**: Nonce verification on all forms
+- **Input validation**: Sanitization of all user inputs
+- **Permission checks**: Capability verification for admin actions
 
 ## Changelog
 
@@ -176,6 +239,9 @@ Yes, you can customize CSS or use template overrides in your theme.
 - WooCommerce integration
 - SEO features
 - Mobile support
+- Elementor integration
+- Advanced caching
+- Schema.org support
 
 ## Credits
 
@@ -184,3 +250,8 @@ Developed based on the feature set of Filter Everything PRO.
 ## License
 
 GPL v2 or later
+
+## Support
+
+- **Repository**: https://github.com/0000wei/power-filter
+- **Issues**: https://github.com/0000wei/power-filter/issues

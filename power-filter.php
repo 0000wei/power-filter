@@ -130,7 +130,14 @@ final class Power_Filter {
         require_once POWER_FILTER_PATH . 'includes/class-frontend.php';
         require_once POWER_FILTER_PATH . 'includes/class-widget.php';
         require_once POWER_FILTER_PATH . 'includes/class-seo.php';
+        require_once POWER_FILTER_PATH . 'includes/class-cache.php';
+        require_once POWER_FILTER_PATH . 'includes/class-advanced-seo.php';
         require_once POWER_FILTER_PATH . 'includes/helper-functions.php';
+        
+        // Elementor integration
+        if (did_action('elementor/loaded')) {
+            require_once POWER_FILTER_PATH . 'includes/integrations/class-elementor.php';
+        }
         
         // Admin classes
         if (is_admin()) {

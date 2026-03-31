@@ -1,0 +1,182 @@
+/**
+ * Power Filter - Admin Styles
+ */
+
+/* Filter Items */
+.pf-filter-item {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background: #fff;
+}
+
+.pf-filter-item.ui-sortable-helper {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.pf-filter-placeholder {
+    border: 1px dashed #0073aa;
+    background: #f5f5f5;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    min-height: 50px;
+}
+
+.pf-filter-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border-bottom: 1px solid #ddd;
+    cursor: move;
+}
+
+.pf-filter-drag-handle {
+    color: #888;
+    margin-right: 10px;
+    cursor: grab;
+}
+
+.pf-filter-drag-handle:active {
+    cursor: grabbing;
+}
+
+.pf-filter-title {
+    flex: 1;
+    font-weight: 600;
+}
+
+.pf-filter-toggle,
+.pf-filter-remove {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #888;
+    padding: 5px;
+}
+
+.pf-filter-toggle:hover,
+.pf-filter-remove:hover {
+    color: #0073aa;
+}
+
+.pf-filter-remove:hover {
+    color: #dc3232;
+}
+
+.pf-filter-body {
+    padding: 15px;
+    display: none;
+}
+
+.pf-filter-item:first-child .pf-filter-body {
+    display: block;
+}
+
+.pf-filter-body .form-table {
+    margin: 0;
+}
+
+.pf-filter-body .form-table th {
+    width: 100px;
+    padding: 5px 10px 5px 0;
+}
+
+.pf-filter-body .form-table td {
+    padding: 5px 0;
+}
+
+/* Add Filter Button */
+#pf-add-filter {
+    margin-top: 10px;
+}
+
+#pf-add-filter .dashicons {
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+/* Shortcodes Display */
+.pf-shortcode-display {
+    display: block;
+    background: #f5f5f5;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Copy Shortcode Button */
+.pf-copy-shortcode {
+    padding: 2px 5px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.pf-copy-shortcode .dashicons {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.pf-copy-shortcode.pf-copied .dashicons {
+    color: #46b450;
+}
+
+/* Column Badge */
+.pf-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #0073aa;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Meta Box Tables */
+#pf_filter_set_settings .form-table,
+#pf_display_settings .form-table {
+    margin: 0;
+}
+
+#pf_filter_set_settings .form-table th,
+#pf_display_settings .form-table th {
+    width: 150px;
+}
+
+/* Filter Type Options */
+.pf-filter-item .pf-taxonomy-source,
+.pf-filter-item .pf-meta-source,
+.pf-filter-item .pf-range-options {
+    background: #f9f9f9;
+}
+
+/* IO Section */
+.pf-io-section {
+    max-width: 600px;
+}
+
+/* Misc */
+#pf-filters-container {
+    min-height: 50px;
+}
+
+.pf-filter-body label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-right: 15px;
+    margin-bottom: 5px;
+}
+
+/* Taxonomy selector */
+.pf-taxonomy-select,
+.pf-meta-input {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* View type preview icons */
+select[name$="[view_type]"] option {
+    padding-left: 20px;
+}
